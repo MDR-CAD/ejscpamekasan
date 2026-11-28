@@ -49,6 +49,9 @@ export const TABLES = {
   ],
   // Galeri foto kegiatan. gambar = link foto yang diunggah ke Vercel Blob.
   gallery: ["id", "judul", "gambar", "tanggal", "created_at", "updated_at"],
+
+  // Pengaturan tampilan situs berbentuk kunci → nilai, mis. kunci "tentang_foto" = link foto.
+  pengaturan: ["id", "kunci", "nilai", "created_at", "updated_at"],
   // Tabel di bawah disiapkan untuk tahap 2 (belum ada halamannya).
   // Kegiatan/event yang tampil di Beranda (hanya teks). waktu = teks bebas, mis. "15:00 WIB".
   kegiatan: [

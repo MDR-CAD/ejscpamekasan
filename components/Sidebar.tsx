@@ -14,6 +14,7 @@ export function Sidebar({user, orgName}: {user: CurrentUser; orgName: string}) {
           {href: "/artikel", label: "Berita & Opini"},
           {href: "/kelola-galeri", label: "Galeri"},
           {href: "/kegiatan", label: "Kegiatan"},
+          {href: "/pengaturan", label: "Pengaturan"},
         ]
       : []),
     {href: "/", label: "← Situs publik"},
