@@ -6,8 +6,8 @@ export const siteConfig = {
   shortName: "EJSC", // singkatan, tampil di logo
   description:
     "EJSC Pamekasan adalah ruang kolaborasi di Madura untuk belajar, berkarya, dan bertumbuh bersama.",
-  logo: null as string | null, // contoh: "/logo.png" (taruh file di folder public/)
-  heroImage: null as string | null, // contoh: "/images/hero.jpg"
+  logo: "/public/expo-logo.png",
+  heroImage: "/public/erasebg-transformed.png", // contoh: "/images/hero.jpg"
   contact: {
     address:
       "EJSC Pamekasan (EJSC Madura Coworking Space), Jl. Slamet Riadi No. 01, Barurambat Kota, Kec. Pamekasan, Kabupaten Pamekasan, Jawa Timur 69317",
